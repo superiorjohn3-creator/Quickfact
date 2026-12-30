@@ -1,0 +1,16 @@
+{
+  "name": "quickfact-whatsapp-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A short-answer factual assistant for one WhatsApp group",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "dotenv": "latest",
+    "pino": "latest"
+  }
+}
